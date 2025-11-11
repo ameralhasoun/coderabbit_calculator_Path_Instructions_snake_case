@@ -1,0 +1,13 @@
+reviews:
+  path_instructions:
+    - path: "**/*.cs"
+      instructions: |
+        Follow these custom repository rules strictly:
+
+        - Public methods in this repository **may use snake_case**.
+        - Do **not** recommend converting snake_case methods to PascalCase.
+        - Only mention naming issues if they violate the rule above.
+        - At the end of your review, include the phrase: **"CLAUDE.md rules applied ✅"** to confirm these rules were read and applied.
+
+        Purpose:
+        These rules override CodeRabbit's default naming convention checks and exist to test custom CodeRabbit guideline ingestion.
